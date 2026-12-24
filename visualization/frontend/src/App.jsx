@@ -152,13 +152,14 @@ function DiscoverySettings({ open, onClose, discoveries, reloadDiscoveries, relo
     event.preventDefault()
     setSubmitting(true)
     setStatus({ message: '正在创建并执行首次发现…', error: false })
-    const data = new FormData(event.currentTarget)
+    const form = event.currentTarget
+    const data = new FormData(form)
     try {
       await api.createDiscovery({
         id: String(data.get('id')).trim(), name: String(data.get('name')).trim(), endpoint: String(data.get('endpoint')).trim(), pathPrefix: String(data.get('pathPrefix')).trim(),
         refreshIntervalSeconds: Number(data.get('refreshIntervalSeconds')), pullIntervalSeconds: Number(data.get('pullIntervalSeconds')),
       })
-      event.currentTarget.reset()
+      form.reset()
       setStatus({ message: '发现配置已启动', error: false })
       await Promise.all([reloadDiscoveries(), reloadFSMs()])
     } catch (error) { setStatus({ message: error.message, error: true }) }
