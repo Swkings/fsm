@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="288" viewBox="0 0 1440 288" role="img" aria-labelledby="title description">
+  <title id="title">FSM · Finite State Machine for Go</title>
+  <desc id="description">角色从 IDLE 起跳，经 JUMP_START 和 IN_AIR，在 LAND 事件后回到 IDLE。</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.5" fill="#ede9d7" opacity=".14"/>
+    </pattern>
+    <linearGradient id="paper" x2="1" y2=".3">
+      <stop stop-color="#1a1917"/>
+      <stop offset=".54" stop-color="#242421"/>
+      <stop offset="1" stop-color="#152624"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#1b1a18"/>
+      <stop offset="1" stop-color="#1b1a18" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="orange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M1 1 9 5 1 9 3 5Z" fill="#ff9976"/>
+    </marker>
+    <marker id="mint" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M1 1 9 5 1 9 3 5Z" fill="#88dfb9"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="288" rx="22" fill="url(#paper)"/>
+  <rect width="1440" height="288" rx="22" fill="url(#dots)"/>
+  <rect width="625" height="288" rx="22" fill="url(#ink)"/>
+  <g fill="#fdf7eb" transform="translate(80 62)">
+    <path d="M0 0H93V23H28V49H84V72H28V116H0Z"/>
+    <path d="M203 0V23H145Q134 23 134 34Q134 45 145 45H171Q208 45 208 80Q208 116 170 116H106V93H169Q181 93 181 81Q181 69 169 69H143Q106 69 106 35Q106 0 144 0Z"/>
+    <path d="M226 116V0H256L290 55 324 0H354V116H327V44L292 98H287L253 44V116Z"/>
+    <circle cx="387" cy="102" r="15" fill="#ff9976"/>
+  </g>
+  <text x="82" y="228" fill="#e5dfd1" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="22" letter-spacing="1.6">FINITE STATE MACHINE FOR GO</text>
+  <g fill="none" stroke-width="3.5">
+    <path d="M740 145H774Q803 145 803 116V111Q803 85 831 85H859" stroke="#ff9976" marker-end="url(#orange)"/>
+    <path d="M1090 85H1134Q1163 85 1163 113V116Q1163 145 1192 145H1214" stroke="#ff9976" marker-end="url(#orange)"/>
+    <path d="M1300 184V198Q1300 232 1266 232H697Q663 232 663 198V187" stroke="#88dfb9" marker-end="url(#mint)"/>
+  </g>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="22" text-anchor="middle">
+    <g fill="#ffaf91">
+      <text x="759" y="76">JUMP</text>
+      <text x="1216" y="76">ANIM_END</text>
+    </g>
+    <rect x="923" y="213" width="112" height="38" rx="19" fill="#1e332d"/>
+    <text x="979" y="240" fill="#a2f5ce">LAND</text>
+    <rect x="581" y="108" width="159" height="74" rx="16" fill="#234139" stroke="#88dfb9" stroke-width="3"/>
+    <rect x="868" y="48" width="222" height="74" rx="16" fill="#35302c" stroke="#dc896c" stroke-width="2.5"/>
+    <rect x="1223" y="108" width="154" height="74" rx="16" fill="#35302c" stroke="#dc896c" stroke-width="2.5"/>
+    <circle cx="618" cy="145" r="14" fill="#88dfb9" opacity=".19"/>
+    <circle cx="618" cy="145" r="7" fill="#88dfb9"/>
+    <g font-size="26" font-weight="bold" fill="#fdf7eb">
+      <text x="677" y="154">IDLE</text>
+      <text x="979" y="94">JUMP_START</text>
+      <text x="1300" y="154">IN_AIR</text>
+    </g>
+  </g>
+</svg>

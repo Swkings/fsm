@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="386" viewBox="0 0 1280 386" role="img" aria-labelledby="title desc">
+  <title id="title">异步队列执行顺序</title>
+  <desc id="desc">direct 正在执行时，low 先入队，high 后入队。direct 结束后先执行 high，再执行 low。图中长度只表示先后顺序。</desc>
+  <rect x="1" y="1" width="1278" height="384" rx="18" stroke="#e4ded3" stroke-width="2" fill="#faf9f5"/>
+  <g font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <g fill="#413e38" font-size="22" font-weight="bold">
+      <text x="52" y="58">事件调度</text>
+      <text x="52" y="138">同步调用</text>
+      <text x="52" y="231">低优先级</text>
+      <text x="52" y="324">高优先级</text>
+    </g>
+    <g stroke="#d7d0c6" stroke-width="2">
+      <path d="M52 80H1225M205 80V354"/>
+      <path d="M714 80V350M956 80V350" stroke-dasharray="6 6"/>
+    </g>
+    <g fill="#635e56" font-size="20">
+      <text x="783" y="57">排队</text>
+      <text x="946" y="57">执行</text>
+      <text x="1075" y="57">时间</text>
+    </g>
+    <path d="M714 50H767" fill="none" stroke="#8a8175" stroke-width="3" stroke-dasharray="6 6"/>
+    <rect x="890" y="40" width="40" height="20" rx="6" fill="#3c765f"/>
+    <path d="M1134 50H1222L1212 42M1222 50 1212 58" fill="none" stroke="#635e56" stroke-width="3"/>
+    <g stroke-width="3" fill="none">
+      <path d="M417 222H956" stroke="#637cae" stroke-dasharray="7 7"/>
+      <path d="M571 315H714" stroke="#bb5638" stroke-dasharray="7 7"/>
+    </g>
+    <circle cx="417" cy="222" r="8" fill="#506aa1"/>
+    <circle cx="571" cy="315" r="8" fill="#ad4d31"/>
+    <g font-size="20" text-anchor="end">
+      <text x="393" y="229" fill="#3e578c">先入队</text>
+      <text x="547" y="322" fill="#a34025">后入队</text>
+    </g>
+  </g>
+  <rect x="258" y="100" width="456" height="58" rx="12" fill="#336b57"/>
+  <rect x="714" y="286" width="242" height="58" rx="12" fill="#a4492f"/>
+  <rect x="956" y="193" width="266" height="58" rx="12" fill="#48649b"/>
+  <g fill="white" text-anchor="middle" font-size="24" font-weight="bold" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+    <text x="486" y="137">01  direct</text>
+    <text x="835" y="323">02  high</text>
+    <text x="1089" y="230">03  low</text>
+  </g>
+</svg>

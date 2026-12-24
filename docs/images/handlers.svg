@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="354" viewBox="0 0 1280 354" role="img" aria-labelledby="title desc">
+  <title id="title">仓库门示例中的三个处理阶段</title>
+  <desc id="desc">closed 收到 open 事件后先校验权限，再执行开门操作，最后记录完成阶段。三个阶段全部成功后提交 opened，任一阶段出错都会中止本次转移。</desc>
+  <rect width="1280" height="354" rx="20" fill="#1d1c1a"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 131H250M478 131H533M738 131H796M1025 131H1090" stroke="#8ddcb7" stroke-width="3"/>
+    <path d="M239 122 250 131 239 140M522 122 533 131 522 140M785 122 796 131 785 140M1079 122 1090 131 1079 140" stroke="#8ddcb7" stroke-width="3"/>
+    <path d="M367 192V227Q367 250 390 250H891Q914 250 914 227V192M638 192V279" stroke="#e59678" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <path d="M630 270 638 279 646 270" stroke="#e59678" stroke-width="3"/>
+  </g>
+  <g fill="#292824" stroke="#655e56" stroke-width="2">
+    <rect x="255" y="70" width="224" height="122" rx="14"/>
+    <rect x="538" y="70" width="200" height="122" rx="14"/>
+    <rect x="801" y="70" width="224" height="122" rx="14"/>
+  </g>
+  <rect x="1095" y="95" width="146" height="72" rx="14" fill="#234139" stroke="#88dfb9" stroke-width="2"/>
+  <g text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="23" font-weight="bold" fill="#faf6ed">
+    <text x="82" y="139">closed</text>
+    <text x="191" y="111" fill="#a5bffc" font-size="21">open</text>
+    <text x="367" y="123">BeforeHandler</text>
+    <text x="638" y="123">Handler</text>
+    <text x="913" y="123">AfterHandler</text>
+    <text x="1168" y="139" fill="#9ae6bd">opened</text>
+  </g>
+  <g text-anchor="middle" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" fill="#c8c4ba">
+    <text x="367" y="161">校验开门权限</text>
+    <text x="638" y="161">执行开门操作</text>
+    <text x="913" y="161">记录完成阶段</text>
+    <text x="1168" y="70" fill="#9ae6bd">提交新状态</text>
+    <text x="638" y="320" fill="#ffb699">任一阶段报错，停止后续处理并记录错误</text>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="464" viewBox="0 0 1280 464" role="img" aria-labelledby="title desc">
+  <title id="title">从 player.fsm 生成 Go 代码</title>
+  <desc id="desc">IDLE 收到 HIT_LIGHT 时进入 ATTACK_LIGHT，对应的可编辑文件为 handlers/s_IDLE_e_HIT_LIGHT.go。再次生成时默认保留业务代码。</desc>
+  <rect width="1280" height="464" rx="20" fill="#1d1c1a"/>
+  <path fill="#242320" d="M640 0H1260Q1280 0 1280 20V444Q1280 464 1260 464H640Z"/>
+  <path d="M640 0V464M0 82H1280" stroke="#494742" stroke-width="2"/>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+    <g font-size="25" font-weight="bold" fill="#fffbf2">
+      <text x="46" y="50">player.fsm</text>
+      <text x="702" y="50">player/</text>
+    </g>
+    <g fill="#c4bfb4" font-size="20" text-anchor="end">
+      <text x="592" y="49">YAML</text>
+      <text x="1234" y="49">GO</text>
+    </g>
+    <rect x="26" y="272" width="560" height="44" rx="7" fill="#432e26"/>
+    <g font-size="22" fill="#ece9e2">
+      <text x="46" y="135" fill="#97b3ff">FSM:</text>
+      <text x="74" y="178"><tspan fill="#97b3ff">Name:</tspan> PlayerAction</text>
+      <text x="74" y="220"><tspan fill="#97b3ff">Initial:</tspan> IDLE</text>
+      <text x="74" y="262" fill="#97b3ff">Transition:</text>
+      <text x="102" y="302" fill="#ffb398">- IDLE -&gt; HIT_LIGHT -&gt; ATTACK_LIGHT</text>
+      <text x="102" y="345">- IDLE -&gt; MOVE -&gt; WALK</text>
+      <text x="102" y="388">- IDLE -&gt; JUMP -&gt; JUMP_START</text>
+      <text x="102" y="431" fill="#c6c1b6">…</text>
+    </g>
+    <g stroke="#888176" fill="none" stroke-width="2.5">
+      <path d="M715 114V212H746M715 132H746M715 172H746"/>
+      <path d="M715 288V368H746M715 304H746"/>
+    </g>
+    <g font-size="22" fill="#f0eee7">
+      <text x="764" y="140">fsmfactory.go</text>
+      <text x="764" y="180">types/fsmmetadata.go</text>
+      <text x="764" y="220">handlers/common.go</text>
+      <text x="764" y="312">types/payload.go</text>
+      <text x="764" y="376" fill="#ffb398">handlers/s_IDLE_e_HIT_LIGHT.go</text>
+    </g>
+    <text x="764" y="421" font-size="21" fill="#bdb7aa">+ 31</text>
+  </g>
+  <path d="M588 294H618Q640 294 640 316V346Q640 368 662 368H694" stroke="#ff9976" stroke-width="3" fill="none"/>
+  <path d="m685 359 15 9-15 9" stroke="#ff9976" stroke-width="3" fill="none"/>
+  <g font-family="'Noto Sans CJK SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="20">
+    <text x="822" y="421" fill="#ccc6bc">个转移处理文件</text>
+    <text x="1234" y="140" text-anchor="end" fill="#adbded">每次更新</text>
+    <text x="1234" y="312" text-anchor="end" fill="#8ddbb3">默认保留</text>
+  </g>
+  <path d="M702 258H1234" stroke="#494742" stroke-dasharray="5 7" stroke-width="2"/>
+</svg>

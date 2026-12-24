@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="454" viewBox="0 0 1280 454" role="img" aria-labelledby="title desc">
+  <title id="title">MCP 查询示例角色的状态与最近三条转移</title>
+  <desc id="desc">fsm_list 找到 PlayerAction，fsm_get 返回 ATTACK_HEAVY 与 80 点体力，fsm_traces 返回 DEAD、REVIVE 和 HIT_HEAVY 三次转移。</desc>
+  <rect width="1280" height="454" rx="20" fill="#1b1b19"/>
+  <g stroke="#41423d" stroke-width="2" fill="none">
+    <path d="M52 86H1228M52 190H1228M52 296H1228"/>
+    <path d="M310 86V415"/>
+  </g>
+  <g font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="bold" font-size="22" fill="#f3eee5">
+    <text x="54" y="56">只读工具</text>
+    <text x="356" y="56">查询结果</text>
+    <text x="356" y="149" font-size="26">示例角色</text>
+    <text x="1226" y="148" text-anchor="end" font-size="21" fill="#9cddbf">1 个实例</text>
+  </g>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">
+    <g font-size="26" font-weight="bold" fill="#f8ae8d">
+      <text x="53" y="149">fsm_list</text>
+      <text x="53" y="253">fsm_get</text>
+      <text x="53" y="382">fsm_traces</text>
+    </g>
+    <g fill="#ccc8c0" font-size="21">
+      <text x="496" y="148">PlayerAction</text>
+      <text x="356" y="251">currentState</text>
+      <text x="908" y="251">stamina</text>
+      <text x="1226" y="55" text-anchor="end" fill="#bdbbb2">MCP  /  tools/call</text>
+    </g>
+    <g fill="#9cddbf" font-size="25" font-weight="bold">
+      <text x="554" y="252">ATTACK_HEAVY</text>
+      <text x="1034" y="252">80</text>
+    </g>
+    <g stroke="#9cddbf" stroke-width="2.8" fill="none">
+      <path d="M430 373H572L561 365M572 373 561 381"/>
+      <path d="M662 373H796L785 365M796 373 785 381"/>
+      <path d="M900 373H1033L1022 365M1033 373 1022 381"/>
+    </g>
+    <g font-size="20" fill="#adc3fa" text-anchor="middle">
+      <text x="500" y="350">DEAD</text>
+      <text x="729" y="350">REVIVE</text>
+      <text x="966" y="350">HIT_HEAVY</text>
+    </g>
+    <g font-size="23" font-weight="bold" fill="#f5f1e9">
+      <text x="354" y="381">HURT</text>
+      <text x="599" y="381">DIE</text>
+      <text x="821" y="381">IDLE</text>
+      <text x="1055" y="381" fill="#9cddbf">ATTACK_HEAVY</text>
+    </g>
+  </g>
+</svg>
